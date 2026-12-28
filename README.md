@@ -12,7 +12,16 @@ Baiterek Hackathon · Healthcare Challenge · MVP-решение кейса «Sm
 и предлагает координатору готовое действие. Пока координатор не нажмёт «Подтвердить», в базе
 не меняется ничего. Каждое решение попадает в неизменяемый журнал аудита.
 
----
+---## Команда
+
+Мы вместе разработали прототип для Healthcare Challenge на Baiterek Hackathon.
+
+## Команда
+
+Мы вместе разработали MEDFLOW INTELLIGENCE для Healthcare Challenge на Baiterek Hackathon.
+
+- [@unknownmoggerboom](https://github.com/unknownmoggerboom) — изучил задачу клиники, участвовал в планировании MVP, сгенерировал часть кода с помощью ИИ и подготовил презентацию для жюри.
+- [@PeterThielCommits](https://github.com/PeterThielCommits) — написал основную часть кода прототипа..
 
 ## 1. Быстрый старт (5 минут, без Docker и без интернета)
 
